@@ -1,0 +1,3 @@
+add_executable(test_Ar_Expression test_Ar_Expression.cpp)
+target_link_libraries(test_Ar_Expression PRIVATE ar_core gtest_main)
+add_test(NAME ArExpressionTests COMMAND test_Ar_Expression)
